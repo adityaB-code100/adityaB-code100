@@ -9,7 +9,7 @@
 
 ## 🚀 About Me  
 
-- 🎓 **3rd Year Engineering Student**
+- 🎓 **Final Year Engineering Student**
 - 💻 Interested in **Full Stack Development, AI/ML & Data Science**
 - 🔭 Working on **Flask, MongoDB, ML & Visualization projects**
 - 🌱 Currently learning **DSA, Machine Learning & System Design**
